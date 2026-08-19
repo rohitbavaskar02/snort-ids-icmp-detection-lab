@@ -40,7 +40,7 @@ The configuration process successfully completed and generated the required buil
 
 ### Screenshot
 
-![Snort Installation and Configuration](01_Snort_Installation_Configuration)
+![Snort Installation and Configuration](01_Snort_Installation_Configuration.png)
 
 ---
 
@@ -52,7 +52,7 @@ The terminal output shows the build process reaching **100%**, with the Snort ex
 
 ### Screenshot
 
-![Snort Build Successful](02_Snort_Build_Successful)
+![Snort Build Successful](02_Snort_Build_Successful.png)
 
 ---
 
@@ -62,7 +62,7 @@ After the build process, Snort and its required documentation/components were in
 
 ### Screenshot
 
-![Snort Installation Successful](03_Snort_Installation_Successful)
+![Snort Installation Successful](03_Snort_Installation_Successful.png)
 
 ---
 
@@ -82,7 +82,7 @@ This confirms that Snort was installed correctly and is available from the termi
 
 ### Screenshot
 
-![Snort Version Verification](04_Snort_Version_Verification)
+![Snort Version Verification](04_Snort_Version_Verification.png)
 
 ---
 
@@ -98,7 +98,7 @@ This confirms that the configuration and rule set were syntactically valid.
 
 ### Screenshot
 
-![Snort Configuration Validation](05_Snort_Configuration_Validation)
+![Snort Configuration Validation](05_Snort_Configuration_Validation.png)
 
 ---
 
@@ -114,7 +114,7 @@ Snort successfully started packet processing and began monitoring network traffi
 
 ### Screenshot
 
-![Snort IDS Running](06_Snort_IDS_Runnin)
+![Snort IDS Running](06_Snort_IDS_Runnin.png)
 
 ---
 
@@ -132,7 +132,7 @@ The alerts displayed the source and destination information, demonstrating that 
 
 ### Screenshot
 
-![ICMP Alert Detection](07_Snort_ICMP_Alert_Detection)
+![ICMP Alert Detection](07_Snort_ICMP_Alert_Detection.png)
 
 ---
 
